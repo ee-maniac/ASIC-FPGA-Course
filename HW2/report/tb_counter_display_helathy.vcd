@@ -1,0 +1,1290 @@
+$date
+	Mon May 11 22:19:16 2026
+$end
+$version
+	ModelSim Version 2020.4
+$end
+$timescale
+	1ns
+$end
+
+$scope module tb_counter_display $end
+$var parameter 112 ! patterns $end
+$var reg 1 " clk $end
+$var reg 1 # rst_n $end
+$var reg 1 $ up_down $end
+$var reg 1 % en $end
+$var reg 1 & load $end
+$var reg 4 ' load_value [3:0] $end
+$var wire 1 ( display [6] $end
+$var wire 1 ) display [5] $end
+$var wire 1 * display [4] $end
+$var wire 1 + display [3] $end
+$var wire 1 , display [2] $end
+$var wire 1 - display [1] $end
+$var wire 1 . display [0] $end
+$var integer 32 / i $end
+$var integer 32 0 j $end
+$var integer 32 1 k $end
+
+$scope module uut $end
+$var wire 1 2 clk $end
+$var wire 1 3 rst_n $end
+$var wire 1 4 up_down $end
+$var wire 1 5 en $end
+$var wire 1 6 load $end
+$var wire 1 7 load_value [3] $end
+$var wire 1 8 load_value [2] $end
+$var wire 1 9 load_value [1] $end
+$var wire 1 : load_value [0] $end
+$var wire 1 ( display [6] $end
+$var wire 1 ) display [5] $end
+$var wire 1 * display [4] $end
+$var wire 1 + display [3] $end
+$var wire 1 , display [2] $end
+$var wire 1 - display [1] $end
+$var wire 1 . display [0] $end
+$var wire 1 ; count [3] $end
+$var wire 1 < count [2] $end
+$var wire 1 = count [1] $end
+$var wire 1 > count [0] $end
+$var wire 1 ? seg [6] $end
+$var wire 1 @ seg [5] $end
+$var wire 1 A seg [4] $end
+$var wire 1 B seg [3] $end
+$var wire 1 C seg [2] $end
+$var wire 1 D seg [1] $end
+$var wire 1 E seg [0] $end
+
+$scope module counter $end
+$var wire 1 2 clk $end
+$var wire 1 3 rst_n $end
+$var wire 1 4 up_down $end
+$var wire 1 5 en $end
+$var wire 1 6 load $end
+$var wire 1 7 load_value [3] $end
+$var wire 1 8 load_value [2] $end
+$var wire 1 9 load_value [1] $end
+$var wire 1 : load_value [0] $end
+$var reg 4 F count [3:0] $end
+$upscope $end
+
+$scope module led_display $end
+$var wire 1 ; bin [3] $end
+$var wire 1 < bin [2] $end
+$var wire 1 = bin [1] $end
+$var wire 1 > bin [0] $end
+$var wire 1 ? seg [6] $end
+$var wire 1 @ seg [5] $end
+$var wire 1 A seg [4] $end
+$var wire 1 B seg [3] $end
+$var wire 1 C seg [2] $end
+$var wire 1 D seg [1] $end
+$var wire 1 E seg [0] $end
+$var wire 1 G segments [0] $end
+$var wire 1 H segments [1] $end
+$var wire 1 I segments [2] $end
+$var wire 1 J segments [3] $end
+$var wire 1 K segments [4] $end
+$var wire 1 L segments [5] $end
+$var wire 1 M segments [6] $end
+$var wire 1 N segments [7] $end
+$var wire 1 O segments [8] $end
+$var wire 1 P segments [9] $end
+$var wire 1 Q segments [10] $end
+$var wire 1 R segments [11] $end
+$var wire 1 S segments [12] $end
+$var wire 1 T segments [13] $end
+$var wire 1 U segments [14] $end
+$var wire 1 V segments [15] $end
+$var wire 1 W segments [16] $end
+$var wire 1 X segments [17] $end
+$var wire 1 Y segments [18] $end
+$var wire 1 Z segments [19] $end
+$var wire 1 [ segments [20] $end
+$var wire 1 \ segments [21] $end
+$var wire 1 ] segments [22] $end
+$var wire 1 ^ segments [23] $end
+$var wire 1 _ segments [24] $end
+$var wire 1 ` segments [25] $end
+$var wire 1 a segments [26] $end
+$var wire 1 b segments [27] $end
+$var wire 1 c segments [28] $end
+$var wire 1 d segments [29] $end
+$var wire 1 e segments [30] $end
+$var wire 1 f segments [31] $end
+$var wire 1 g segments [32] $end
+$var wire 1 h segments [33] $end
+$var wire 1 i segments [34] $end
+$var wire 1 j segments [35] $end
+$var wire 1 k segments [36] $end
+$var wire 1 l segments [37] $end
+$var wire 1 m segments [38] $end
+$var wire 1 n segments [39] $end
+$var wire 1 o segments [40] $end
+$var wire 1 p segments [41] $end
+$var wire 1 q segments [42] $end
+$var wire 1 r segments [43] $end
+$var wire 1 s segments [44] $end
+$var wire 1 t segments [45] $end
+$var wire 1 u segments [46] $end
+$var wire 1 v segments [47] $end
+$var wire 1 w segments [48] $end
+$var wire 1 x segments [49] $end
+$var wire 1 y segments [50] $end
+$var wire 1 z segments [51] $end
+$var wire 1 { segments [52] $end
+$var wire 1 | segments [53] $end
+$var wire 1 } segments [54] $end
+$var wire 1 ~ segments [55] $end
+$var wire 1 !! segments [56] $end
+$var wire 1 "! segments [57] $end
+$var wire 1 #! segments [58] $end
+$var wire 1 $! segments [59] $end
+$var wire 1 %! segments [60] $end
+$var wire 1 &! segments [61] $end
+$var wire 1 '! segments [62] $end
+$var wire 1 (! segments [63] $end
+$var wire 1 )! segments [64] $end
+$var wire 1 *! segments [65] $end
+$var wire 1 +! segments [66] $end
+$var wire 1 ,! segments [67] $end
+$var wire 1 -! segments [68] $end
+$var wire 1 .! segments [69] $end
+$var wire 1 /! segments [70] $end
+$var wire 1 0! segments [71] $end
+$var wire 1 1! segments [72] $end
+$var wire 1 2! segments [73] $end
+$var wire 1 3! segments [74] $end
+$var wire 1 4! segments [75] $end
+$var wire 1 5! segments [76] $end
+$var wire 1 6! segments [77] $end
+$var wire 1 7! segments [78] $end
+$var wire 1 8! segments [79] $end
+$var wire 1 9! segments [80] $end
+$var wire 1 :! segments [81] $end
+$var wire 1 ;! segments [82] $end
+$var wire 1 <! segments [83] $end
+$var wire 1 =! segments [84] $end
+$var wire 1 >! segments [85] $end
+$var wire 1 ?! segments [86] $end
+$var wire 1 @! segments [87] $end
+$var wire 1 A! segments [88] $end
+$var wire 1 B! segments [89] $end
+$var wire 1 C! segments [90] $end
+$var wire 1 D! segments [91] $end
+$var wire 1 E! segments [92] $end
+$var wire 1 F! segments [93] $end
+$var wire 1 G! segments [94] $end
+$var wire 1 H! segments [95] $end
+$var wire 1 I! segments [96] $end
+$var wire 1 J! segments [97] $end
+$var wire 1 K! segments [98] $end
+$var wire 1 L! segments [99] $end
+$var wire 1 M! segments [100] $end
+$var wire 1 N! segments [101] $end
+$var wire 1 O! segments [102] $end
+$var wire 1 P! segments [103] $end
+$var wire 1 Q! segments [104] $end
+$var wire 1 R! segments [105] $end
+$var wire 1 S! segments [106] $end
+$var wire 1 T! segments [107] $end
+$var wire 1 U! segments [108] $end
+$var wire 1 V! segments [109] $end
+$var wire 1 W! segments [110] $end
+$var wire 1 X! segments [111] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1"
+0#
+0$
+0%
+0&
+b0 '
+b0 F
+b1100111100100100000110100110001001000100000000111100000000000100000100011000000110001100001001100000111000 !
+b10000 /
+bx 0
+bx 1
+1.
+0-
+0,
+0+
+0*
+0)
+0(
+0>
+0=
+0<
+0;
+1E
+0D
+0C
+0B
+0A
+0@
+0?
+1G
+0H
+0I
+0J
+0K
+0L
+0M
+1N
+1O
+1P
+1Q
+0R
+0S
+1T
+0U
+1V
+0W
+0X
+1Y
+0Z
+0[
+0\
+1]
+1^
+0_
+0`
+0a
+0b
+0c
+0d
+1e
+1f
+0g
+0h
+1i
+0j
+0k
+1l
+0m
+0n
+1o
+0p
+0q
+0r
+0s
+0t
+0u
+1v
+0w
+1x
+1y
+1z
+1{
+0|
+0}
+0~
+0!!
+0"!
+0#!
+0$!
+0%!
+0&!
+0'!
+0(!
+0)!
+1*!
+0+!
+0,!
+0-!
+0.!
+0/!
+00!
+01!
+12!
+03!
+04!
+05!
+06!
+07!
+08!
+09!
+0:!
+1;!
+1<!
+1=!
+0>!
+0?!
+0@!
+1A!
+1B!
+0C!
+0D!
+1E!
+0F!
+0G!
+0H!
+0I!
+1J!
+0K!
+0L!
+0M!
+0N!
+1O!
+1P!
+0Q!
+0R!
+0S!
+0T!
+1U!
+1V!
+1W!
+0X!
+0:
+09
+08
+07
+06
+05
+04
+03
+12
+$end
+#5
+0"
+02
+#10
+1#
+1"
+13
+12
+#15
+0"
+02
+#20
+1%
+1$
+b0 0
+b0 1
+b0 /
+1"
+15
+14
+12
+b1 F
+1>
+1D
+1C
+1B
+1?
+1-
+1,
+1+
+1(
+#25
+0"
+02
+#30
+b1 0
+b1 /
+1"
+12
+b10 F
+0>
+1=
+0E
+0C
+0B
+1A
+0?
+0.
+0,
+0+
+1*
+0(
+#35
+0"
+02
+#40
+b10 0
+b10 /
+1"
+12
+b11 F
+1>
+1C
+0A
+1,
+0*
+#45
+0"
+02
+#50
+b11 0
+b11 /
+1"
+12
+b100 F
+0>
+0=
+1<
+0D
+1B
+1?
+0-
+1+
+1(
+#55
+0"
+02
+#60
+b100 0
+b100 /
+1"
+12
+b101 F
+1>
+0B
+1@
+0?
+0+
+1)
+0(
+#65
+0"
+02
+#70
+b101 0
+b101 /
+1"
+12
+b110 F
+0>
+1=
+0C
+0,
+#75
+0"
+02
+#80
+b110 0
+b110 /
+1"
+12
+b111 F
+1>
+1E
+1D
+1C
+1B
+0@
+1.
+1-
+1,
+1+
+0)
+#85
+0"
+02
+#90
+b111 0
+b111 /
+1"
+12
+b1000 F
+0>
+0=
+0<
+1;
+0E
+0D
+0C
+0B
+0.
+0-
+0,
+0+
+#95
+0"
+02
+#100
+b1000 0
+b1000 /
+1"
+12
+b1001 F
+1>
+1C
+1,
+#105
+0"
+02
+#110
+b1001 0
+b1001 /
+1"
+12
+b1010 F
+0>
+1=
+0C
+1B
+0,
+1+
+#115
+0"
+02
+#120
+b1010 0
+b1010 /
+1"
+12
+b1011 F
+1>
+0B
+1@
+1?
+0+
+1)
+1(
+#125
+0"
+02
+#130
+b1011 0
+b1011 /
+1"
+12
+b1100 F
+0>
+0=
+1<
+1E
+1A
+0?
+1.
+1*
+0(
+#135
+0"
+02
+#140
+b1100 0
+b1100 /
+1"
+12
+b1101 F
+1>
+0E
+1D
+0A
+0@
+1?
+0.
+1-
+0*
+0)
+1(
+#145
+0"
+02
+#150
+b1101 0
+b1101 /
+1"
+12
+b1110 F
+0>
+1=
+0D
+1A
+1@
+0?
+0-
+1*
+1)
+0(
+#155
+0"
+02
+#160
+b1110 0
+b1110 /
+1"
+12
+b1111 F
+1>
+1B
+1+
+#165
+0"
+02
+#170
+b1111 0
+b1111 /
+1"
+12
+b0 F
+0>
+0=
+0<
+0;
+1E
+0B
+0A
+0@
+1.
+0+
+0*
+0)
+#175
+0"
+02
+#180
+b10000 0
+b0 0
+b10000 /
+1"
+12
+b1 F
+1>
+1D
+1C
+1B
+1?
+1-
+1,
+1+
+1(
+#185
+0"
+02
+#190
+b1 0
+b10001 /
+1"
+12
+b10 F
+0>
+1=
+0E
+0C
+0B
+1A
+0?
+0.
+0,
+0+
+1*
+0(
+#195
+0"
+02
+#200
+b10 0
+b10010 /
+1"
+12
+b11 F
+1>
+1C
+0A
+1,
+0*
+#205
+0"
+02
+#210
+b11 0
+b10011 /
+1"
+12
+b100 F
+0>
+0=
+1<
+0D
+1B
+1?
+0-
+1+
+1(
+#215
+0"
+02
+#220
+b100 0
+b10100 /
+0%
+0#
+1"
+05
+03
+12
+b0 F
+0<
+1E
+0C
+0B
+0?
+1.
+0,
+0+
+0(
+#225
+0"
+02
+#230
+1#
+1"
+13
+12
+#235
+0"
+02
+#240
+1%
+0$
+b0 0
+b0 /
+1"
+15
+04
+12
+b1111 F
+1>
+1=
+1<
+1;
+0E
+1B
+1A
+1@
+0.
+1+
+1*
+1)
+#245
+0"
+02
+#250
+b11111111111111111111111111111111 0
+b1111 0
+b1 /
+1"
+12
+b1110 F
+0>
+0B
+0+
+#255
+0"
+02
+#260
+b1110 0
+b10 /
+1"
+12
+b1101 F
+1>
+0=
+1D
+0A
+0@
+1?
+1-
+0*
+0)
+1(
+#265
+0"
+02
+#270
+b1101 0
+b11 /
+1"
+12
+b1100 F
+0>
+1E
+0D
+1A
+1@
+0?
+1.
+0-
+1*
+1)
+0(
+#275
+0"
+02
+#280
+b1100 0
+b100 /
+1"
+12
+b1011 F
+1>
+1=
+0<
+0E
+0A
+1?
+0.
+0*
+1(
+#285
+0"
+02
+#290
+b1011 0
+b101 /
+1"
+12
+b1010 F
+0>
+1B
+0@
+0?
+1+
+0)
+0(
+#295
+0"
+02
+#300
+b1010 0
+b110 /
+1"
+12
+b1001 F
+1>
+0=
+1C
+0B
+1,
+0+
+#305
+0"
+02
+#310
+b1001 0
+b111 /
+1"
+12
+b1000 F
+0>
+0C
+0,
+#315
+0"
+02
+#320
+b1000 0
+b1000 /
+1"
+12
+b111 F
+1>
+1=
+1<
+0;
+1E
+1D
+1C
+1B
+1.
+1-
+1,
+1+
+#325
+0"
+02
+#330
+b111 0
+b1001 /
+1"
+12
+b110 F
+0>
+0E
+0D
+0C
+0B
+1@
+0.
+0-
+0,
+0+
+1)
+#335
+0"
+02
+#340
+b110 0
+b1010 /
+1"
+12
+b101 F
+1>
+0=
+1C
+1,
+#345
+0"
+02
+#350
+b101 0
+b1011 /
+1"
+12
+b100 F
+0>
+1B
+0@
+1?
+1+
+0)
+1(
+#355
+0"
+02
+#360
+b100 0
+b1100 /
+1"
+12
+b11 F
+1>
+1=
+0<
+1D
+0B
+0?
+1-
+0+
+0(
+#365
+0"
+02
+#370
+b11 0
+b1101 /
+1"
+12
+b10 F
+0>
+0C
+1A
+0,
+1*
+#375
+0"
+02
+#380
+b10 0
+b1110 /
+1"
+12
+b1 F
+1>
+0=
+1E
+1C
+1B
+0A
+1?
+1.
+1,
+1+
+0*
+1(
+#385
+0"
+02
+#390
+b1 0
+b1111 /
+1"
+12
+b0 F
+0>
+0D
+0C
+0B
+0?
+0-
+0,
+0+
+0(
+#395
+0"
+02
+#400
+b0 0
+b10000 /
+1"
+12
+b1111 F
+1>
+1=
+1<
+1;
+0E
+1B
+1A
+1@
+0.
+1+
+1*
+1)
+#405
+0"
+02
+#410
+b11111111111111111111111111111111 0
+b1111 0
+b10001 /
+1"
+12
+b1110 F
+0>
+0B
+0+
+#415
+0"
+02
+#420
+b1110 0
+b10010 /
+1"
+12
+b1101 F
+1>
+0=
+1D
+0A
+0@
+1?
+1-
+0*
+0)
+1(
+#425
+0"
+02
+#430
+b1101 0
+b10011 /
+1"
+12
+b1100 F
+0>
+1E
+0D
+1A
+1@
+0?
+1.
+0-
+1*
+1)
+0(
+#435
+0"
+02
+#440
+b1100 0
+b10100 /
+0%
+0#
+1"
+05
+03
+12
+b0 F
+0<
+0;
+0A
+0@
+0*
+0)
+#445
+0"
+02
+#450
+1#
+1"
+13
+12
+#455
+0"
+02
+#460
+1%
+1&
+b1000 '
+1$
+1"
+15
+16
+17
+14
+12
+b1000 F
+1;
+0E
+0.
+#465
+0"
+02
+#470
+0&
+1"
+06
+12
+b1001 F
+1>
+1C
+1,
+#475
+0"
+02
+#480
+1&
+b100 '
+0$
+1"
+16
+18
+07
+04
+12
+b100 F
+0>
+1<
+0;
+1B
+1?
+1+
+1(
+#485
+0"
+02
+#490
+0&
+1"
+06
+12
+b11 F
+1>
+1=
+0<
+1D
+0B
+0?
+1-
+0+
+0(
+#495
+0"
+02
+#500
+0%
+0#
+1"
+05
+03
+12
+b0 F
+0>
+0=
+1E
+0D
+0C
+1.
+0-
+0,
+#505
+0"
+02
+#510
+1#
+1"
+13
+12
+#515
+0"
+02
+#520
+1$
+1"
+14
+12
+#525
+0"
+02
+#530
+1%
+1"
+15
+12
+b1 F
+1>
+1D
+1C
+1B
+1?
+1-
+1,
+1+
+1(
+#535
+0"
+02
+#540
+1"
+12
+b10 F
+0>
+1=
+0E
+0C
+0B
+1A
+0?
+0.
+0,
+0+
+1*
+0(
+#545
+0"
+02
+#550
+0%
+1"
+05
+12
+#555
+0"
+02
+#560
+1"
+12
+#565
+0"
+02
+#570
+1"
+12
+#575
+0"
+02
+#580
+1"
+12
+#585
+0"
+02
