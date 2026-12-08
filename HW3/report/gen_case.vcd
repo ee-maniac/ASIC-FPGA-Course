@@ -1,0 +1,1062 @@
+$date
+	Sat May 23 23:07:12 2026
+$end
+$version
+	ModelSim Version 2020.4
+$end
+$timescale
+	1ns
+$end
+
+$scope module tb_lfsr_top $end
+$var parameter 32 ! SEQ_LEN $end
+$var reg 1 " clk $end
+$var reg 1 # rst_n $end
+$var reg 1 $ en $end
+$var reg 1 % load $end
+$var reg 16 & init_state [15:0] $end
+$var wire 1 ' random_out [15] $end
+$var wire 1 ( random_out [14] $end
+$var wire 1 ) random_out [13] $end
+$var wire 1 * random_out [12] $end
+$var wire 1 + random_out [11] $end
+$var wire 1 , random_out [10] $end
+$var wire 1 - random_out [9] $end
+$var wire 1 . random_out [8] $end
+$var wire 1 / random_out [7] $end
+$var wire 1 0 random_out [6] $end
+$var wire 1 1 random_out [5] $end
+$var wire 1 2 random_out [4] $end
+$var wire 1 3 random_out [3] $end
+$var wire 1 4 random_out [2] $end
+$var wire 1 5 random_out [1] $end
+$var wire 1 6 random_out [0] $end
+
+$scope function is_valid_state $end
+$var reg 1 7 is_valid_state $end
+$var reg 8 8 state [7:0] $end
+$upscope $end
+
+$scope task check_lfsr_sequence $end
+$var integer 32 9 num_step $end
+$var integer 32 : i $end
+$var integer 32 ; error_count $end
+$upscope $end
+
+$scope task run_lfsr_test $end
+$var integer 32 < num_step $end
+$upscope $end
+
+$scope module uut $end
+$var parameter 32 = LFSR_TYPE $end
+$var wire 1 > clk $end
+$var wire 1 ? rst_n $end
+$var wire 1 @ en $end
+$var wire 1 A load $end
+$var wire 1 B init_state [15] $end
+$var wire 1 C init_state [14] $end
+$var wire 1 D init_state [13] $end
+$var wire 1 E init_state [12] $end
+$var wire 1 F init_state [11] $end
+$var wire 1 G init_state [10] $end
+$var wire 1 H init_state [9] $end
+$var wire 1 I init_state [8] $end
+$var wire 1 J init_state [7] $end
+$var wire 1 K init_state [6] $end
+$var wire 1 L init_state [5] $end
+$var wire 1 M init_state [4] $end
+$var wire 1 N init_state [3] $end
+$var wire 1 O init_state [2] $end
+$var wire 1 P init_state [1] $end
+$var wire 1 Q init_state [0] $end
+$var wire 1 ' random_out [15] $end
+$var wire 1 ( random_out [14] $end
+$var wire 1 ) random_out [13] $end
+$var wire 1 * random_out [12] $end
+$var wire 1 + random_out [11] $end
+$var wire 1 , random_out [10] $end
+$var wire 1 - random_out [9] $end
+$var wire 1 . random_out [8] $end
+$var wire 1 / random_out [7] $end
+$var wire 1 0 random_out [6] $end
+$var wire 1 1 random_out [5] $end
+$var wire 1 2 random_out [4] $end
+$var wire 1 3 random_out [3] $end
+$var wire 1 4 random_out [2] $end
+$var wire 1 5 random_out [1] $end
+$var wire 1 6 random_out [0] $end
+
+$scope begin lfsr_8bit $end
+$var wire 1 R state_8b [7] $end
+$var wire 1 S state_8b [6] $end
+$var wire 1 T state_8b [5] $end
+$var wire 1 U state_8b [4] $end
+$var wire 1 V state_8b [3] $end
+$var wire 1 W state_8b [2] $end
+$var wire 1 X state_8b [1] $end
+$var wire 1 Y state_8b [0] $end
+$var wire 1 Z random_8b [7] $end
+$var wire 1 [ random_8b [6] $end
+$var wire 1 \ random_8b [5] $end
+$var wire 1 ] random_8b [4] $end
+$var wire 1 ^ random_8b [3] $end
+$var wire 1 _ random_8b [2] $end
+$var wire 1 ` random_8b [1] $end
+$var wire 1 a random_8b [0] $end
+
+$scope module lfsr_8bit $end
+$var parameter 32 b WIDTH $end
+$var parameter 8 c TAPS $end
+$var wire 1 > clk $end
+$var wire 1 ? rst_n $end
+$var wire 1 @ en $end
+$var wire 1 A load $end
+$var wire 1 J init_state [7] $end
+$var wire 1 K init_state [6] $end
+$var wire 1 L init_state [5] $end
+$var wire 1 M init_state [4] $end
+$var wire 1 N init_state [3] $end
+$var wire 1 O init_state [2] $end
+$var wire 1 P init_state [1] $end
+$var wire 1 Q init_state [0] $end
+$var reg 8 d state [7:0] $end
+$var wire 1 Z random_out [7] $end
+$var wire 1 [ random_out [6] $end
+$var wire 1 \ random_out [5] $end
+$var wire 1 ] random_out [4] $end
+$var wire 1 ^ random_out [3] $end
+$var wire 1 _ random_out [2] $end
+$var wire 1 ` random_out [1] $end
+$var wire 1 a random_out [0] $end
+$var wire 1 e xor_chain [8] $end
+$var wire 1 f xor_chain [7] $end
+$var wire 1 g xor_chain [6] $end
+$var wire 1 h xor_chain [5] $end
+$var wire 1 i xor_chain [4] $end
+$var wire 1 j xor_chain [3] $end
+$var wire 1 k xor_chain [2] $end
+$var wire 1 l xor_chain [1] $end
+$var wire 1 m xor_chain [0] $end
+$var wire 1 n feedback_val $end
+
+$scope begin xor_loop[7] $end
+$var parameter 32 o pos $end
+$upscope $end
+
+$scope begin xor_loop[6] $end
+$var parameter 32 p pos $end
+$upscope $end
+
+$scope begin xor_loop[5] $end
+$var parameter 32 q pos $end
+$upscope $end
+
+$scope begin xor_loop[4] $end
+$var parameter 32 r pos $end
+$upscope $end
+
+$scope begin xor_loop[3] $end
+$var parameter 32 s pos $end
+$upscope $end
+
+$scope begin xor_loop[2] $end
+$var parameter 32 t pos $end
+$upscope $end
+
+$scope begin xor_loop[1] $end
+$var parameter 32 u pos $end
+$upscope $end
+
+$scope begin xor_loop[0] $end
+$var parameter 32 v pos $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1"
+0#
+0$
+0%
+b0 &
+b11111111 d
+x7
+bx 8
+b11110 !
+b1 =
+b1000 b
+b10111000 c
+b0 v
+b1 u
+b10 t
+b11 s
+b100 r
+b101 q
+b110 p
+b111 o
+bx 9
+bx :
+bx ;
+b11110 <
+16
+15
+14
+13
+12
+11
+10
+1/
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+1Y
+1X
+1W
+1V
+1U
+1T
+1S
+1R
+1a
+1`
+1_
+1^
+1]
+1\
+1[
+1Z
+0m
+0l
+0k
+0j
+1i
+0h
+1g
+1f
+0e
+0n
+0Q
+0P
+0O
+0N
+0M
+0L
+0K
+0J
+0I
+0H
+0G
+0F
+0E
+0D
+0C
+0B
+0A
+0@
+0?
+1>
+$end
+#5
+0"
+0>
+#10
+1#
+1"
+1?
+1>
+#15
+0"
+0>
+#20
+1%
+b10101010 &
+1"
+1A
+1P
+1N
+1L
+1J
+1>
+b10101010 d
+1h
+0g
+0f
+1e
+1n
+0Y
+0W
+0U
+0S
+0a
+0_
+0]
+0[
+06
+04
+02
+00
+#25
+0"
+0>
+#30
+0%
+1$
+b11110 9
+b0 ;
+b0 :
+b10101010 8
+17
+1"
+0A
+1@
+1>
+b11010101 d
+1g
+0h
+0i
+1h
+1f
+0e
+0n
+1Y
+0X
+1W
+0V
+1U
+0T
+1S
+1a
+0`
+1_
+0^
+1]
+0\
+1[
+16
+05
+14
+03
+12
+01
+10
+#35
+0"
+0>
+#40
+b1 :
+b11010101 8
+1"
+1>
+b1101010 d
+1e
+0g
+0h
+1i
+1h
+0f
+1n
+0e
+0n
+0Y
+1X
+0W
+1V
+0U
+1T
+0R
+0a
+1`
+0_
+1^
+0]
+1\
+0Z
+06
+15
+04
+13
+02
+11
+0/
+#45
+0"
+0>
+#50
+b10 :
+b1101010 8
+1"
+1>
+b110101 d
+0h
+0i
+1h
+1Y
+0X
+1W
+0V
+1U
+0S
+1a
+0`
+1_
+0^
+1]
+0[
+16
+05
+14
+03
+12
+00
+#55
+0"
+0>
+#60
+b11 :
+b110101 8
+1"
+1>
+b11010 d
+1g
+1i
+0h
+1f
+1e
+0g
+0f
+1n
+0e
+0n
+0Y
+1X
+0W
+1V
+0T
+0a
+1`
+0_
+1^
+0\
+06
+15
+04
+13
+01
+#65
+0"
+0>
+#70
+b100 :
+b11010 8
+1"
+1>
+b1101 d
+1h
+1g
+1f
+1e
+1n
+1Y
+0X
+1W
+0U
+1a
+0`
+1_
+0]
+16
+05
+14
+02
+#75
+0"
+0>
+#80
+b101 :
+b1101 8
+1"
+1>
+b10000110 d
+0e
+0i
+0h
+0n
+0g
+0f
+1e
+1n
+0Y
+1X
+0V
+1R
+0a
+1`
+0^
+1Z
+06
+15
+03
+1/
+#85
+0"
+0>
+#90
+b110 :
+b10000110 8
+1"
+1>
+b11000011 d
+1Y
+0W
+1S
+1a
+0_
+1[
+16
+04
+10
+#95
+0"
+0>
+#100
+b111 :
+b11000011 8
+1"
+1>
+b11100001 d
+1g
+1f
+0e
+0n
+0X
+1T
+0`
+1\
+05
+11
+#105
+0"
+0>
+#110
+b1000 :
+b11100001 8
+1"
+1>
+b1110000 d
+1e
+1h
+0g
+1n
+0f
+0e
+0n
+0Y
+1U
+0R
+0a
+1]
+0Z
+06
+12
+0/
+#115
+0"
+0>
+#120
+b1001 :
+b1110000 8
+1"
+1>
+b111000 d
+1i
+0h
+1g
+1f
+1e
+1n
+1V
+0S
+1^
+0[
+13
+00
+#125
+0"
+0>
+#130
+b1010 :
+b111000 8
+1"
+1>
+b10011100 d
+0e
+0g
+0f
+0n
+1e
+1n
+1W
+0T
+1R
+1_
+0\
+1Z
+14
+01
+1/
+#135
+0"
+0>
+#140
+b1011 :
+b10011100 8
+1"
+1>
+b11001110 d
+1h
+1g
+1f
+0e
+0n
+1X
+0U
+1S
+1`
+0]
+1[
+15
+02
+10
+#145
+0"
+0>
+#150
+b1100 :
+b11001110 8
+1"
+1>
+b1100111 d
+1e
+0g
+0i
+0h
+0f
+1n
+0e
+1g
+1f
+0n
+1e
+1n
+1Y
+0V
+1T
+0R
+1a
+0^
+1\
+0Z
+16
+03
+11
+0/
+#155
+0"
+0>
+#160
+b1101 :
+b1100111 8
+1"
+1>
+b10110011 d
+0e
+1h
+0g
+0n
+0f
+1e
+1n
+0W
+1U
+0S
+1R
+0_
+1]
+0[
+1Z
+04
+12
+00
+1/
+#165
+0"
+0>
+#170
+b1110 :
+b10110011 8
+1"
+1>
+b11011001 d
+1g
+1i
+0h
+1f
+0e
+0g
+0f
+0n
+1e
+1n
+0X
+1V
+0T
+1S
+0`
+1^
+0\
+1[
+05
+13
+01
+10
+#175
+0"
+0>
+#180
+b1111 :
+b11011001 8
+1"
+1>
+b11101100 d
+1g
+1h
+0g
+0Y
+1W
+0U
+1T
+0a
+1_
+0]
+1\
+06
+14
+02
+11
+#185
+0"
+0>
+#190
+b10000 :
+b11101100 8
+1"
+1>
+b11110110 d
+0h
+0i
+1h
+1X
+0V
+1U
+1`
+0^
+1]
+15
+03
+12
+#195
+0"
+0>
+#200
+b10001 :
+b11110110 8
+1"
+1>
+b11111011 d
+1i
+0h
+1g
+1f
+0e
+0n
+1Y
+0W
+1V
+1a
+0_
+1^
+16
+04
+13
+#205
+0"
+0>
+#210
+b10010 :
+b11111011 8
+1"
+1>
+b1111101 d
+1e
+1n
+0X
+1W
+0R
+0`
+1_
+0Z
+05
+14
+0/
+#215
+0"
+0>
+#220
+b10011 :
+b1111101 8
+1"
+1>
+b10111110 d
+0e
+0n
+0Y
+1X
+0S
+1R
+0a
+1`
+0[
+1Z
+06
+15
+00
+1/
+#225
+0"
+0>
+#230
+b10100 :
+b10111110 8
+1"
+1>
+b1011111 d
+1e
+0g
+0f
+1n
+0e
+0n
+1Y
+0T
+1S
+0R
+1a
+0\
+1[
+0Z
+16
+01
+10
+0/
+#235
+0"
+0>
+#240
+b10101 :
+b1011111 8
+1"
+1>
+b101111 d
+1g
+1h
+0g
+0U
+1T
+0S
+0]
+1\
+0[
+02
+11
+00
+#245
+0"
+0>
+#250
+b10110 :
+b101111 8
+1"
+1>
+b10111 d
+1g
+0h
+0i
+1h
+1f
+1e
+1n
+0V
+1U
+0T
+0^
+1]
+0\
+03
+12
+01
+#255
+0"
+0>
+#260
+b10111 :
+b10111 8
+1"
+1>
+b10001011 d
+0e
+0h
+1i
+1h
+0n
+0W
+1V
+0U
+1R
+0_
+1^
+0]
+1Z
+04
+13
+02
+1/
+#265
+0"
+0>
+#270
+b11000 :
+b10001011 8
+1"
+1>
+b1000101 d
+1e
+0i
+0h
+1n
+0g
+0f
+0e
+0n
+0X
+1W
+0V
+1S
+0R
+0`
+1_
+0^
+1[
+0Z
+05
+14
+03
+10
+0/
+#275
+0"
+0>
+#280
+b11001 :
+b1000101 8
+1"
+1>
+b100010 d
+1g
+1f
+1e
+1n
+0Y
+1X
+0W
+1T
+0S
+0a
+1`
+0_
+1\
+0[
+06
+15
+04
+11
+00
+#285
+0"
+0>
+#290
+b11010 :
+b100010 8
+1"
+1>
+b10010001 d
+0e
+0g
+1h
+1g
+0n
+1Y
+0X
+1U
+0T
+1R
+1a
+0`
+1]
+0\
+1Z
+16
+05
+12
+01
+1/
+#295
+0"
+0>
+#300
+b11011 :
+b10010001 8
+1"
+1>
+b1001000 d
+1e
+0h
+1i
+1h
+1n
+0Y
+1V
+0U
+1S
+0R
+0a
+1^
+0]
+1[
+0Z
+06
+13
+02
+10
+0/
+#305
+0"
+0>
+#310
