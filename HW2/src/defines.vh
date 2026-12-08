@@ -1,0 +1,2 @@
+//`define FAULTY_COUNTER
+//`define PROCEDURAL_DECODER
