@@ -1,7 +1,7 @@
 # Digital System Design (ASIC & FPGA)
 
-**University:** Sharif University of Technology (SUT)
-**Department:** Electrical Engineering
+**University:** Sharif University of Technology (SUT)    
+**Department:** Electrical Engineering  
 
 ## Overview
 This repository contains my homework assignments, RTL/SystemVerilog designs, post-synthesis simulations, and course project for the **Digital System Design** course at Sharif University of Technology. Each directory includes the original assignment specification, source/simulation files, and selected report deliverables.
